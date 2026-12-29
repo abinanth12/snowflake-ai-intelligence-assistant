@@ -212,3 +212,44 @@ snowflake-ai-intelligence-assistant/
 ## Data sources and attribution
 
 The configured source material is official Snowflake documentation. Snowflake and its documentation are attributed to their respective owners. This is an independent learning project; it is not affiliated with or endorsed by Snowflake. Follow applicable documentation terms before redistribution. Raw HTML, extracted text, index metadata, and live logs should remain local unless redistribution rights are established. The code and aggregate experiment summaries can be shared independently of those corpus artifacts.
+
+
+## Application Demo
+
+### Interactive RAG Assistant
+
+A local Streamlit interface for querying Snowflake documentation.
+
+![Chatbot Home](docs/screenshots/chatbot_home.png)
+
+### Source-Cited Responses
+
+Hybrid retrieval and cross-encoder reranking provide relevant
+documentation chunks to the local LLM. Users can inspect cited
+evidence and response metrics.
+
+![RAG Response](docs/screenshots/rag_response.png)
+
+Citation ID validation does not guarantee factual accuracy
+or answer completeness.
+
+### Scope Checking and Abstention
+
+The assistant abstains when requested account-specific
+information is unavailable in the indexed documentation.
+
+![Insufficient Context](docs/screenshots/insufficient_context.png)
+
+### Operational Monitoring
+
+SQLite-backed telemetry tracks request outcomes, response
+latency, token usage, and citation validity.
+
+![Monitoring Dashboard](docs/screenshots/monitoring_dashboard.png)
+
+### REST API
+
+FastAPI provides a documented REST endpoint with structured
+responses and performance diagnostics.
+
+![Swagger API](docs/screenshots/swagger_api.png)
