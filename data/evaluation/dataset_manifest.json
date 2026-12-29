@@ -1,0 +1,34 @@
+{
+  "dataset_version": "1.0.0",
+  "corpus_metadata_checksum": "a4b971772ae3977586b9110f3a0e26369ca3e2ef0046ecb05ea69604a207268e",
+  "corpus_chunk_count": 189,
+  "question_count": 60,
+  "answerable_count": 40,
+  "category_counts": {
+    "direct_factual": 15,
+    "technical_keyword": 10,
+    "semantic_paraphrase": 10,
+    "multi_part": 5,
+    "in_domain_unanswerable": 10,
+    "out_of_domain": 10
+  },
+  "split_counts": {
+    "calibration": 30,
+    "test": 30
+  },
+  "relevance_pair_count": 203,
+  "grade_counts": {
+    "2": 89,
+    "1": 114
+  },
+  "labels": {
+    "2": "direct evidence for all or part of the answer",
+    "1": "related background or incomplete support",
+    "0": "not judged relevant (implicit, not exhaustive)"
+  },
+  "judgment_method": "Assistant-authored corpus-based provisional relevance judgments, not retrieval rankings; independent review recommended.",
+  "file_sha256": {
+    "questions.jsonl": "a890772a90a0692ef36fbde151ceb4247b7a558b63fdd2bbcdaccc3f9a8072a8",
+    "relevance_labels.jsonl": "3a2e9e6d19c2de67aa25eb37d4048c02e37960c9003fce530cef74359f65ee97"
+  }
+}

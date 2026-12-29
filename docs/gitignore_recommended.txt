@@ -1,0 +1,19 @@
+# Merge these into the existing .gitignore (do not overwrite it).
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+backups/
+logs/
+data/raw/
+data/processed/
+data/indexes/
+data/evaluation/corpus_review.*
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
